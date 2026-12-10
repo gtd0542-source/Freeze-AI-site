@@ -54,9 +54,9 @@ img, svg { display: block; }
 .nav { position: sticky; top: 0; z-index: 50; transition: background 0.3s, border-color 0.3s; border-bottom: 1px solid transparent; }
 .nav.scrolled { background: rgba(11, 15, 20, 0.72); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-color: var(--night-line); }
 .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 21px; letter-spacing: -0.02em; }
-.brand .serif { color: var(--ochre-light); }
-.mark { width: 25px; height: 24px; flex: none; display: inline-block; background: currentColor; -webkit-mask: url('/brand/frezz-logo-white.png') center / contain no-repeat; mask: url('/brand/frezz-logo-white.png') center / contain no-repeat; }
+/* Same lockup as the founder dashboard: the fridge logo, then "Frezz AI" in one bold system sans. */
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-family: ui-sans-serif, "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em; }
+.mark { width: 28px; height: 27px; flex: none; display: inline-block; background: currentColor; -webkit-mask: url('/brand/frezz-logo-white.png') center / contain no-repeat; mask: url('/brand/frezz-logo-white.png') center / contain no-repeat; }
 .nav-links { display: flex; align-items: center; gap: 28px; font-size: 15px; }
 .nav-links a { text-decoration: none; color: var(--on-night-2); transition: color 0.2s; }
 .nav-links a:hover { color: var(--on-night); }
